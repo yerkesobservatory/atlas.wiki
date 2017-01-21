@@ -21,4 +21,4 @@ MQTT is organized around topics; these are individual *message streams* that all
 
 `/seo/request` - the telescope control server is subscribed to this topic. Sending messages on this topic can trigger the telescope server to publish updated information on other topics (i.e. requesting the current contents of the queue to be published on `/seo/status`)
 
-`/seo/request` - this topic is used for direct control of the telescope. This topic is for official, authorized use only; this provides full control over every function of the Stone Edge telescope. 
+`/seo/control` - this topic is used for direct control of the telescope. This topic is for official, authorized use only; this provides full control over every function of the Stone Edge telescope. 
