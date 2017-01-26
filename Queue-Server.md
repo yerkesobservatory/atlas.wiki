@@ -1,5 +1,3 @@
-## Queue Server
-
 The queue server is responsible for receiving imaging requests for the queue, scheduling these into an optimal execution order, and manually executing the queue through the regular telescope control interface.
 
 ### Communication with the Queue Server
