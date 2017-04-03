@@ -1,1 +1,14 @@
-Welcome to the seo wiki!
+Welcome to the Stone Edge Observatory image queue wiki! 
+
+This document details the usage and development of the queue infrastructure. If you are interested in learning how to _use_ the queue system, try [here](https://github.com/yerkesobservatory/seo/wiki/queue-requests). If you are interested in developing and/or extending the software infrastructure, take a read of the [system architecture](https://github.com/yerkesobservatory/seo/wiki/architecture) page and then the [configuration](https://github.com/yerkesobservatory/seo/wiki/configuration) page. 
+
+## Table of Contents  
+#### For _Users_
+[Image Queue](https://github.com/yerkesobservatory/seo/wiki/queue-requests)    
+
+#### For _Developers_
+[System Architecture](https://github.com/yerkesobservatory/seo/wiki/architecture)  
+[Configuration](https://github.com/yerkesobservatory/seo/wiki/configuration)  
+[Message Standards](https://github.com/yerkesobservatory/seo/wiki/messaging)  
+[Telescope Control](https://github.com/yerkesobservatory/seo/wiki/telescope)  
+[Custom Modules](https://github.com/yerkesobservatory/seo/wiki/custom-modules)  
