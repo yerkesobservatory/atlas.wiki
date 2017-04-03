@@ -13,3 +13,5 @@ MQTT is organized around topics; these are individual _message stream_ that allo
 `/seo/queue` - the queue server subscribes to this topic; messages sent to this channel can be used to add requests to the queue, add dates in the future for which the queue should be executed, query the current sessions in the queue, etc. 
 
 `/seo/pipeline` - the pipeline component is listening on this topic. Specifically, it is looking for messages about what imaging sessions have been completed, and where they are located, so it can begin processing the images asynchronously. 
+
+[TODO: detailed description of FSM for each of the components]
