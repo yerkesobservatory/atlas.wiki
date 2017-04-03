@@ -11,6 +11,6 @@ This document details the usage and development of the queue infrastructure. If 
 #### For _Developers_
 [System Architecture](https://github.com/yerkesobservatory/seo/wiki/System-Architecture)  
 [Configuration](https://github.com/yerkesobservatory/seo/wiki/Configuration)  
-[Message Standards](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
+[Messaging Interfaces](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
 [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
 [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/Custom-Modules)  
