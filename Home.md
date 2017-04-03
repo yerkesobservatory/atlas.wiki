@@ -13,4 +13,5 @@ This document details the usage and development of the queue infrastructure. If 
 * [Messaging Interfaces](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
 * [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
 * [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/Custom-Modules)
-* [Installation](https://github.com/yerkesobservatory/seo/wiki/Installation)  
+* [Setting up a Development Environment](https://github.com/yerkesobservatory/seo/wiki/Development-Environment)  
+* [Installation](https://github.com/yerkesobservatory/seo/wiki/Installation)
