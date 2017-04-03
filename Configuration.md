@@ -1,0 +1,3 @@
+This queue system has been written to be completely independent of the telescope it is controlling. All parameters, server addresses, and commands are written in a single [YAML](http://yaml.org/) file in the root of the repository; this is converted into a Python dictionary by the `seo` launch script and passed to all objects that it creates. New modules must also take this object and use configuration values to specify _telescope-specific_ options. 
+
+While the `config.yaml` file is well-commented and should serve as the definitive reference, this document attempts to show each of the configuration options in more detail. 
