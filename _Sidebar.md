@@ -10,4 +10,5 @@
 * [Messaging Interfaces](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
 * [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
 * [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/Custom-Modules)
+* [Installation](https://github.com/yerkesobservatory/seo/wiki/Installation)
 
