@@ -4,7 +4,7 @@
 [Image Queue](https://github.com/yerkesobservatory/seo/wiki/Queue-Requests)  
 
 #### For _Developers_
-[System Architecture](https://github.com/yerkesobservatory/seo/wiki/System-Architecture)
+[System Architecture](https://github.com/yerkesobservatory/seo/wiki/System-Architecture)  
 [Configuration](https://github.com/yerkesobservatory/seo/wiki/Configuration)  
 [Message Standards](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
 [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
