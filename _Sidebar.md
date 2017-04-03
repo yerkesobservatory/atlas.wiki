@@ -1,3 +1,5 @@
+[Home](https://github.com/yerkesobservatory/seo/wiki)
+
 #### For _Users_
 [Image Queue](https://github.com/yerkesobservatory/seo/wiki/queue-requests)  
 
