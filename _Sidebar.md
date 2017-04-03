@@ -4,10 +4,10 @@
 * [Image Queue](https://github.com/yerkesobservatory/seo/wiki/Queue-Requests)  
 
 #### For _Developers_
-* [Setting up a Development Environment](https://github.com/yerkesobservatory/seo/wiki/Development-Environment)  
 * [System Architecture](https://github.com/yerkesobservatory/seo/wiki/System-Architecture)  
 * [Messaging Interfaces](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
 * [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
 * [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/Custom-Modules)
+* [Setting up a Development Environment](https://github.com/yerkesobservatory/seo/wiki/Development-Environment)  
 * [Installation](https://github.com/yerkesobservatory/seo/wiki/Installation)
 
