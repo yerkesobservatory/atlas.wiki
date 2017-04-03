@@ -1,1 +1,0 @@
-So you want to submit a request to the Stone Edge Observatory queue? 
