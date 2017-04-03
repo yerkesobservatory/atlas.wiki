@@ -1,4 +1,9 @@
-#### For Users
-[Submit a queue request](https://github.com/yerkesobservatory/seo/wiki/Submit-queue-request)
+#### For _Users_
+[Image Queue](https://github.com/yerkesobservatory/seo/wiki/queue-requests)
 
-#### For Developers
+#### For _Developers_
+[Configuration](https://github.com/yerkesobservatory/seo/wiki/configuration)
+[System Architecture](https://github.com/yerkesobservatory/seo/wiki/architecture)
+[Message Standards](https://github.com/yerkesobservatory/seo/wiki/messaging)
+[Telescope Control](https://github.com/yerkesobservatory/seo/wiki/telescope)
+[Custom Modules](https://github.com/yerkesobservatory/seo/wiki/custom-modules)
