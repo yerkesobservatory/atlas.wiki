@@ -1,4 +1,6 @@
-To make the implementation of custom/new modules easier, a base template is provided in [templates/server.py](https://github.com/yerkesobservatory/seo/blob/master/templates/server.py). This file can be copied into the `modules/` directory and modified to implement whatever functionality is desired. This document outlines some of the features of this template (inherited from its [parent](https://github.com/yerkesobservatory/seo/blob/master/templates/mqtt.py)). The template is documented so it should be fairly straightforward but a few methods and members are not described in the code. 
+To make the implementation of custom/new modules easier, a base template is provided in [templates/server.py](https://github.com/yerkesobservatory/seo/blob/master/templates/server.py). We strongly recommend opening that file and giving it a quick read before you continue... 
+
+This file can be copied into the `modules/` directory and modified to implement whatever functionality is desired. This document outlines some of the features of this template (inherited from its [parent](https://github.com/yerkesobservatory/seo/blob/master/templates/mqtt.py)). The template is documented so it should be fairly straightforward but a few methods and members are not described in the code. 
 
 The template handles the connection and disconnection with the MQTT broker, as well as providing a number of convenient functions to help build interesting modules. 
 
