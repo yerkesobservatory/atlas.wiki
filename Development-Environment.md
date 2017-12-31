@@ -66,12 +66,17 @@ or using your distro's package manager
 
 Once installed, change to the `atlas/web` directory and run
 
+    meteor npm install --save jquery babel-runtime
+    meteor npm install --save bcrypt
+
+This will install the necessary packages. To start the local development server, run 
+
     meteor
 
-This will install the necessary packages and start the local development server. Open your favourite browser and go to
+Then open your favourite browser and go to
 
     http://localhost:3000
 
-to see the Meteor site. 
+to see the Atlas site. 
 
 In lieu of a setup walkthrough, the app creates a user with email `newaccount@admin.com`. The randomly-generated password for this account is printed to the Terminal in which you ran `meteor`. Sign in with this account, and then create another account for yourself. (This will be fixed in a future release)
