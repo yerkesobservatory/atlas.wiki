@@ -62,6 +62,7 @@ To setup the Javascript web app, install Meteor; on OS X/Linux this can be done 
 
 or using your distro's package manager
 
+    # ARCH LINUX
     pacaur -S meteor-js
 
 Once installed, change to the `atlas/web` directory and run
