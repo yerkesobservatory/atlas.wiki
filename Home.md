@@ -1,17 +1,18 @@
-Welcome to the Stone Edge Observatory image queue wiki! 
+Welcome to Atlas, a tool for the real-time control of remote observatories as well as sophisticated queueing and automated execution system with both web and command-line frontends. 
 
-This document details the usage and development of the queue infrastructure. If you are interested in learning how to _use_ the queue system, try [here](https://github.com/yerkesobservatory/seo/wiki/queue-requests). If you are interested in developing and/or extending the software infrastructure, take a read of the [system architecture](https://github.com/yerkesobservatory/seo/wiki/architecture) page and then the [configuration](https://github.com/yerkesobservatory/seo/wiki/configuration) page. 
+This wiki details the installation, usage, and development of the queue infrastructure. For help with using an existing Atlas system, please see our [Tutorial](https://github.com/yerkesobservatory/atlas/wiki/tutorial) in order to get started quickly. If you are interested in installing the Atlas system at your observatory, please see our [Installation Guide](https://github.com/yerkesobservatory/atlas/wiki/install). For the creation of third party modules that interface with an Atlas system, see our guide on [Writing Modules](https://github.com/yerkesobservatory/wiki/modules), or if you are interested in developing the internals of Atlas itself, please see the [Developer's Guide](https://github.com/yerkesobservatory/wiki/developer). 
 
 ## Table of Contents  
-[Home](https://github.com/yerkesobservatory/seo/wiki)
 
 #### For _Users_
-* [Image Queue](https://github.com/yerkesobservatory/seo/wiki/Queue-Requests)  
+* [Tutorial](https://github.com/yerkesobservatory/atlas/wiki/tutorial) 
+* [Real-time Control](https://github.com/yerkesobservatory/atlas/wiki/real-time)
+* [Automated Queue](https://github.com/yerkesobservatory/atlas/wiki/queue)
+* [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/modules)
+
+#### Installation
+* [Installation Guide](https://github.com/yerkesobservatory/atlas/wiki/install)
+* [Configuration](https://github.com/yerkesobservatory/atlas/wiki/configuration)
 
 #### For _Developers_
-* [System Architecture](https://github.com/yerkesobservatory/seo/wiki/System-Architecture)  
-* [Messaging Interfaces](https://github.com/yerkesobservatory/seo/wiki/Messaging-Interfaces)  
-* [Telescope Control](https://github.com/yerkesobservatory/seo/wiki/Telescope-Control)  
-* [Custom Modules](https://github.com/yerkesobservatory/seo/wiki/Custom-Modules)
-* [Setting up a Development Environment](https://github.com/yerkesobservatory/seo/wiki/Development-Environment)  
-* [Installation](https://github.com/yerkesobservatory/seo/wiki/Installation)
+* [Developer's Guide](https://github.com/yerkesobservatory/wiki/developer)
