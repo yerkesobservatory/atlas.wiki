@@ -1,8 +1,44 @@
-To make the implementation of custom/new modules easier, a base template is provided in [templates/server.py](https://github.com/yerkesobservatory/seo/blob/master/templates/server.py). We strongly recommend opening that file and giving it a quick read before you continue... 
+Atlas has been designed to allow users to easily create their own modules that respond to and interact with the rest of the Atlas system; this is achieved by using a many-to-many messaging system to communicate between Atlas components. Whenever an internal Atlas components performs a specific task (opening the dome, starting a new observation, changing the filter), the component sends a message to a message broker that redistributes that message to whoever wants to receive it. 
 
-This file can be copied into the `modules/` directory and modified to implement whatever functionality is desired. This document outlines some of the features of this template (inherited from its [parent](https://github.com/yerkesobservatory/seo/blob/master/templates/mqtt.py)). The template is documented so it should be fairly straightforward but a few methods and members are not described in the code. 
+By listening to these messages, and sending some of your own in response, your module can react with the rest of the Atlas system. The standard that defines these messages can be found [here](https://github.com/yerkesobservatory/atlas/wiki/Messaging-Standard). The Atlas library also provides access to various modules and routines to make working with the observatory easier, as well as accessing the observation database. 
 
-The template handles the connection and disconnection with the MQTT broker, as well as providing a number of convenient functions to help build interesting modules. 
+To make the implementation of custom/new modules easier, a base template is provided in [modules/templates/base.py](https://github.com/yerkesobservatory/atlas/blob/master/modules/template/server.py). We strongly recommend opening that file and giving it a quick read before you continue... 
+
+...
+
+Now that you're back. This file serves as template for you to fill in your desired functionality; indeed, many internal Atlas components are only slight modifications to this template. 
+
+#### Creating a module
+To create a module, create a directory with the name of your module in `/modules/`. To demonstrate this process, we are going to go through the process of creating a simple server, called `LoggingServer`. The goal of this server is to log every message that it receives to a file. To create the module, we create a directory in `modules`
+
+    mkdir modules/logging
+
+and create a `__init__.py`, and copy our template over
+
+    cd modules/logging
+    cp ../templates/server.py .
+    touch __init__.py
+
+We then edit `server.py` to change the name of our module to LoggingServer
+
+    # change 
+    class MyServer(base.MQTTServer):
+
+    # TO
+    class LoggingServer(base.MQTTServer):
+
+Finally, edit `__init__.py` to create a reference to a `Server` object. 
+
+    ## add this to __init__.py
+    from . import server
+    Server = server.LoggingServer
+
+Once you have done this, the normal Atlas startup script `atlas` will recognize your module and it can be started like any other Atlas module
+
+    # note, we use the name of the directory we created, 'logging', not 'LoggingServer'
+    ./atlas start logging 
+
+Ta Da! You should now have an Atlas module that does absolutely nothing. We will change that in the next section. 
 
 #### Reacting to messages
 Whenever your module receives a message on one of its subscribed topics, the `process_message` function is called. 
