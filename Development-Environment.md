@@ -69,6 +69,7 @@ Once installed, change to the `atlas/web` directory and run
 
     meteor npm install --save jquery babel-runtime
     meteor npm install --save bcrypt
+    meteor npm install --save @babel/runtime
 
 This will install the necessary packages. To start the local development server, run 
 
